@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|c:\\users\\felipe alves\\documents\\cursos udemy\\linguagem c#\\sess\u00E3o 8 enumera\u00E7\u00F5es e composi\u00E7\u00E3o!\\enumcomposicao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T16:30:52.892Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
