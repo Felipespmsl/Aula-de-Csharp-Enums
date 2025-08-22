@@ -34,6 +34,7 @@ namespace EnumComposicao
                 Console.WriteLine($"Enter #{i} contract data: ");
                 Console.Write("Date (DD/MM/YYYY): ");
                 DateTime date = DateTime.Parse(Console.ReadLine());
+                Console.Write("Value per hour: ");
             }
         }
     }

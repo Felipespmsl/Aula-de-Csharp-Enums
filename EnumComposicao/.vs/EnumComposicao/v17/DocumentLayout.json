@@ -7,19 +7,19 @@
       "RelativeMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|c:\\users\\felipe alves\\documents\\cursos udemy\\linguagem c#\\sess\u00E3o 8 enumera\u00E7\u00F5es e composi\u00E7\u00E3o!\\enumcomposicao\\entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|solutionrelative:entities\\enums\\workerlevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|c:\\users\\felipe alves\\documents\\cursos udemy\\linguagem c#\\sess\u00E3o 8 enumera\u00E7\u00F5es e composi\u00E7\u00E3o!\\enumcomposicao\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|solutionrelative:entities\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|c:\\users\\felipe alves\\documents\\cursos udemy\\linguagem c#\\sess\u00E3o 8 enumera\u00E7\u00F5es e composi\u00E7\u00E3o!\\enumcomposicao\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|solutionrelative:entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|c:\\users\\felipe alves\\documents\\cursos udemy\\linguagem c#\\sess\u00E3o 8 enumera\u00E7\u00F5es e composi\u00E7\u00E3o!\\enumcomposicao\\entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C1707A59-B6A0-4BBE-BE19-8B0120ED2230}|EnumComposicao.csproj|solutionrelative:entities\\hourcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,8 +42,7 @@
               "RelativeToolTip": "Entities\\Enums\\WorkerLevel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T16:45:09.708Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-22T16:45:09.708Z"
             },
             {
               "$type": "Document",
@@ -55,8 +54,7 @@
               "RelativeToolTip": "Entities\\Worker.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAowDIAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T16:42:54.173Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-22T16:42:54.173Z"
             },
             {
               "$type": "Document",
@@ -68,8 +66,7 @@
               "RelativeToolTip": "Entities\\HourContract.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T16:38:24.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-22T16:38:24.114Z"
             },
             {
               "$type": "Document",
@@ -81,8 +78,7 @@
               "RelativeToolTip": "Entities\\Department.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-22T16:35:33.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-22T16:35:33.355Z"
             },
             {
               "$type": "Document",
@@ -92,7 +88,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Felipe Alves\\Documents\\CURSOS UDEMY\\Linguagem C#\\Sess\u00E3o 8 Enumera\u00E7\u00F5es e Composi\u00E7\u00E3o!\\EnumComposicao\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-22T16:30:52.892Z",
               "EditorCaption": ""
