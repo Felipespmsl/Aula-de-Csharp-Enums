@@ -1,0 +1,7 @@
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\obj\Debug\EnumComposicao.csproj.AssemblyReference.cache
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\obj\Debug\EnumComposicao.csproj.CoreCompileInputs.cache
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\bin\Debug\EnumComposicao.exe.config
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\bin\Debug\EnumComposicao.exe
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\bin\Debug\EnumComposicao.pdb
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\obj\Debug\EnumComposicao.exe
+c:\Users\Felipe Alves\Documents\CURSOS UDEMY\Linguagem C#\Sessão 8 Enumerações e Composição!\EnumComposicao\obj\Debug\EnumComposicao.pdb

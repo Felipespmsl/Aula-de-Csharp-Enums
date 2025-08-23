@@ -19,7 +19,7 @@ namespace EnumComposicao
             Console.Write("Name: ");
             string name = Console.ReadLine();
             Console.Write("Level (Junior/Midlevel/Senior): ");
-            WorkerLevel level = Enum.Parse<WorkerLevel>(Console.ReadLine());
+                WorkerLevel level = (WorkerLevel)Enum.Parse(typeof(WorkerLevel), Console.ReadLine());
             Console.Write("Base salary");
             double baseSalaty = double.Parse(Console.ReadLine(), CultureInfo.InvariantCulture);
 
